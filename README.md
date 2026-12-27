@@ -2,6 +2,7 @@
 
 [![Apify Store](https://img.shields.io/badge/Apify_Store-5_Live_Actors-00A86B?style=flat-square)](https://apify.com/mitsuha-poi)
 [![MCP Ready](https://img.shields.io/badge/MCP-Claude_%7C_Cursor_%7C_n8n-1D4ED8?style=flat-square)](https://mcp.apify.com)
+[![Dev.to Article](https://img.shields.io/badge/Dev.to-Architecture_Writeup-0A0A0A?style=flat-square)](https://dev.to/mitsuha-poi/how-i-built-5-zero-browser-data-apis-mcp-tools-running-at-00001-00002run-1i3d)
 [![License: MIT](https://img.shields.io/badge/License-MIT-slate?style=flat-square)](LICENSE)
 
 Ready-to-run **Model Context Protocol (MCP)**, **Node.js**, and **Python** examples for 5 ultra-fast, **zero-browser** data APIs on Apify Store.
