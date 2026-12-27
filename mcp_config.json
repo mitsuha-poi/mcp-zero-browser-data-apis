@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.apify.com/sse?actors=mitsuha-poi/universal-ats-jobs-api,mitsuha-poi/website-contact-tech-enricher,mitsuha-poi/url-status-ssl-sitemap-auditor,mitsuha-poi/pdf-web-to-llm-markdown,mitsuha-poi/substack-rss-newsletter-api"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
